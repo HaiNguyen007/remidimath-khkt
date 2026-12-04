@@ -21,7 +21,7 @@ import {
 
 import CopyIcon from "../icons/copy.svg";
 import LoadingIcon from "../icons/three-dots.svg";
-import NextChatIcon from "../icons/nextchat-bot.png";
+import RemidiMathIcon from "../icons/RemidiMath-bot.png";
 import ShareIcon from "../icons/share.svg";
 
 import DownloadIcon from "../icons/download.svg";
@@ -516,7 +516,7 @@ export function ImagePreviewer(props: {
         <div className={styles["chat-info"]}>
           <div className={clsx(styles["logo"], "no-dark")}>
             <NextImage
-              src={NextChatIcon.src}
+              src={RemidiMathIcon.src}
               alt="logo"
               width={50}
               height={50}
@@ -524,9 +524,9 @@ export function ImagePreviewer(props: {
           </div>
 
           <div>
-            <div className={styles["main-title"]}>NextChat</div>
+            <div className={styles["main-title"]}>RemidiMath</div>
             <div className={styles["sub-title"]}>
-              github.com/ChatGPTNextWeb/NextChat
+              github.com/ChatGPTNextWeb/RemidiMath
             </div>
             <div className={styles["icons"]}>
               <MaskAvatar avatar={config.avatar} />
