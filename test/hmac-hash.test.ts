@@ -34,7 +34,7 @@ describe("hash (SHA-256)", () => {
   });
 
   test("returns a 64-character lowercase hex string", () => {
-    expect(hash("RemidiMath")).toMatch(/^[0-9a-f]{64}$/);
+    expect(hash("nextchat")).toMatch(/^[0-9a-f]{64}$/);
   });
 
   test("is deterministic for the same input", () => {

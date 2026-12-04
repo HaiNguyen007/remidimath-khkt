@@ -28,7 +28,7 @@ const no: PartialLocaleType = {
     SaasTips:
       "Konfigurasjonen er for komplisert, jeg vil bruke det med en gang",
     TopTips:
-      "🥳 RemidiMath AI lanseringstilbud, lås opp de nyeste store modellene nå",
+      "🥳 NextChat AI lanseringstilbud, lås opp de nyeste store modellene nå",
   },
   ChatItem: {
     ChatItemCount: (count: number) => `${count} samtaler`,
@@ -300,10 +300,10 @@ const no: PartialLocaleType = {
 
     Access: {
       SaasStart: {
-        Title: "Bruk RemidiMath AI",
+        Title: "Bruk NextChat AI",
         Label: "(Den mest kostnadseffektive løsningen)",
         SubTitle:
-          "Offisielt vedlikeholdt av RemidiMath, klar til bruk uten konfigurasjon, støtter de nyeste store modellene",
+          "Offisielt vedlikeholdt av NextChat, klar til bruk uten konfigurasjon, støtter de nyeste store modellene",
         ChatNow: "Chat nå",
       },
 

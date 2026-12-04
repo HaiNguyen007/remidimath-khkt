@@ -7,7 +7,7 @@ import {
 import { getClientConfig } from "../config/client";
 import { createPersistStore } from "../utils/store";
 import { clientUpdate } from "../utils";
-import RemidiMathIcon from "../icons/RemidiMath-bot.png";
+import NextChatIcon from "../icons/nextchat-bot.png";
 import Locale from "../locales";
 import { ClientApi } from "../client/api";
 
@@ -105,9 +105,9 @@ export const useUpdateStore = createPersistStore(
                       if (version === remoteId) {
                         // Show a notification using Tauri
                         window.__TAURI__?.notification.sendNotification({
-                          title: "RemidiMath",
+                          title: "NextChat",
                           body: `${Locale.Settings.Update.IsLatest}`,
-                          icon: `${RemidiMathIcon.src}`,
+                          icon: `${NextChatIcon.src}`,
                           sound: "Default",
                         });
                       } else {
@@ -115,9 +115,9 @@ export const useUpdateStore = createPersistStore(
                           Locale.Settings.Update.FoundUpdate(`${remoteId}`);
                         // Show a notification for the new version using Tauri
                         window.__TAURI__?.notification.sendNotification({
-                          title: "RemidiMath",
+                          title: "NextChat",
                           body: updateMessage,
-                          icon: `${RemidiMathIcon.src}`,
+                          icon: `${NextChatIcon.src}`,
                           sound: "Default",
                         });
                         clientUpdate();

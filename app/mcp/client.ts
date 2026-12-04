@@ -32,7 +32,7 @@ export async function createClient(
 
   const client = new Client(
     {
-      name: `RemidiMath-mcp-client-${id}`,
+      name: `nextchat-mcp-client-${id}`,
       version: "1.0.0",
     },
     {

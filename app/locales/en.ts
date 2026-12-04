@@ -28,7 +28,7 @@ const en: LocaleType = {
     Later: "Later",
     SaasTips: "Too Complex, Use Immediately Now",
     TopTips:
-      "🥳 RemidiMath AI launch promotion: Instantly unlock the latest models!",
+      "🥳 NextChat AI launch promotion: Instantly unlock the latest models!",
   },
   ChatItem: {
     ChatItemCount: (count: number) => `${count} messages`,
@@ -315,10 +315,10 @@ const en: LocaleType = {
     },
     Access: {
       SaasStart: {
-        Title: "Use RemidiMath AI",
+        Title: "Use NextChat AI",
         Label: " (Most Cost-Effective Option)",
         SubTitle:
-          "Maintained by RemidiMath, zero setup needed, unlock the latest models",
+          "Maintained by NextChat, zero setup needed, unlock the latest models",
         ChatNow: "Start Now",
       },
       AccessCode: {

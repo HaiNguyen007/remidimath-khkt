@@ -27,7 +27,7 @@ const cs: PartialLocaleType = {
     Return: "Návrat",
     SaasTips: "Konfigurace je příliš složitá, chci okamžitě začít používat",
     TopTips:
-      "🥳 Uvítací nabídka RemidiMath AI, okamžitě odemkněte nejnovější velké modely",
+      "🥳 Uvítací nabídka NextChat AI, okamžitě odemkněte nejnovější velké modely",
   },
   ChatItem: {
     ChatItemCount: (count: number) => `${count} konverzací`,
@@ -295,10 +295,10 @@ const cs: PartialLocaleType = {
 
     Access: {
       SaasStart: {
-        Title: "Použití RemidiMath AI",
+        Title: "Použití NextChat AI",
         Label: "(Nejlepší nákladově efektivní řešení)",
         SubTitle:
-          "Oficiálně udržováno RemidiMath, připraveno k použití bez konfigurace, podporuje nejnovější velké modely",
+          "Oficiálně udržováno NextChat, připraveno k použití bez konfigurace, podporuje nejnovější velké modely",
         ChatNow: "Začněte chatovat nyní",
       },
 

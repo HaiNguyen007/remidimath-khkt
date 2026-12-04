@@ -27,7 +27,7 @@ const bn: PartialLocaleType = {
     Return: "ফিরে আসা",
     SaasTips: "কনফিগারেশন খুব কঠিন, আমি অবিলম্বে ব্যবহার করতে চাই",
     TopTips:
-      "🥳 RemidiMath AI প্রথম প্রকাশের অফার, এখনই সর্বশেষ বড় মডেলগুলি আনলক করুন",
+      "🥳 NextChat AI প্রথম প্রকাশের অফার, এখনই সর্বশেষ বড় মডেলগুলি আনলক করুন",
   },
   ChatItem: {
     ChatItemCount: (count: number) => `${count} টি চ্যাট`,
@@ -295,10 +295,10 @@ const bn: PartialLocaleType = {
 
     Access: {
       SaasStart: {
-        Title: "RemidiMath AI ব্যবহার করুন",
+        Title: "NextChat AI ব্যবহার করুন",
         Label: "(সেরা মূল্যসাশ্রয়ী সমাধান)",
         SubTitle:
-          "RemidiMath কর্তৃক অফিসিয়াল রক্ষণাবেক্ষণ, শূন্য কনফিগারেশন ব্যবহার শুরু করুন, সর্বশেষ বড় মডেলগুলি সমর্থন করে",
+          "NextChat কর্তৃক অফিসিয়াল রক্ষণাবেক্ষণ, শূন্য কনফিগারেশন ব্যবহার শুরু করুন, সর্বশেষ বড় মডেলগুলি সমর্থন করে",
         ChatNow: "এখনই চ্যাট করুন",
       },
 
